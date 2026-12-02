@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://korean-skincare-taiwan.vercel.app/sitemap.xml
